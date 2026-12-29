@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.env
+.analyzer_bec/
+*.eml
+*.msg
+informe*
+bec_analysis*.json
+bloqueo*.csv
+mapa*
+*.log
