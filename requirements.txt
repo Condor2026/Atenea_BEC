@@ -1,0 +1,11 @@
+# Panel web
+dash
+dash-cytoscape
+plotly
+pandas
+# Red (incluye soporte SOCKS para Tor)
+requests[socks]
+# Dominios
+python-whois
+dnspython
+# analizador_eml.py no necesita ninguna de estas: solo Python 3.9+
