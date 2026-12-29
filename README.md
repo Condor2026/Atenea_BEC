@@ -1,8 +1,8 @@
 <div align="center">
-
 # 🦉 ATENEA BEC
 
 ### Panel local de autodefensa contra phishing, fraude BEC y malware en el correo
+![Condor](Atenea.jpeg)
 
 ![Python](https://img.shields.io/badge/Python-3.9+-0a6cff?style=for-the-badge&logo=python&logoColor=white)
 ![Dash](https://img.shields.io/badge/Dash-Panel_web-e3002b?style=for-the-badge&logo=plotly&logoColor=white)
