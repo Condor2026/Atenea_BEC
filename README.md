@@ -5,6 +5,7 @@
   <sub>Panel local de autodefensa contra phishing, fraude BEC y malware en el correo</sub>
 </p>
 
+![Condor](Atenea.jpeg) 
 <p align="center">
   <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-0a6cff?style=for-the-badge&logo=python&logoColor=white">
   <img alt="Dash" src="https://img.shields.io/badge/Dash-Panel_web-e3002b?style=for-the-badge&logo=plotly&logoColor=white">
