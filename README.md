@@ -84,8 +84,8 @@ flowchart LR
 ## 🚀 Instalación
 
 ```bash
-git clone https://github.com/Condor2026/atenea-bec.git
-cd atenea-bec
+git clone https://github.com/Condor2026/Atenea_BEC
+cd Atenea_BEC
 python3 -m venv .venv
 source .venv/bin/activate
 pip install -r requirements.txt
