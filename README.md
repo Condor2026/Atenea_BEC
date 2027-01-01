@@ -5,42 +5,31 @@
   <sub>Panel local de autodefensa contra phishing, fraude BEC y malware en el correo</sub>
 </p>
 
-![Condor](Atenea.jpeg) 
-<p align="center">
-  <img alt="Python" src="https://img.shields.io/badge/Python-3.9%2B-0a6cff?style=for-the-badge&logo=python&logoColor=white">
-  <img alt="Dash" src="https://img.shields.io/badge/Dash-Panel_web-e3002b?style=for-the-badge&logo=plotly&logoColor=white">
-  <img alt="Plotly" src="https://img.shields.io/badge/Plotly-M%C3%A9tricas-0a6cff?style=for-the-badge&logo=plotly&logoColor=white">
-  <img alt="Cytoscape" src="https://img.shields.io/badge/Cytoscape.js-Grafo-e3002b?style=for-the-badge&logo=cytoscape&logoColor=white">
-</p>
-
-<p align="center">
-  <img alt="IMAP" src="https://img.shields.io/badge/IMAP-SSL-0a6cff?style=for-the-badge&logo=gmail&logoColor=white">
-  <img alt="EML" src="https://img.shields.io/badge/.EML-Parser-e3002b?style=for-the-badge&logo=maildotru&logoColor=white">
-  <img alt="YARA" src="https://img.shields.io/badge/YARA-Reglas-0a6cff?style=for-the-badge">
-  <img alt="Tor" src="https://img.shields.io/badge/Tor-SOCKS5-e3002b?style=for-the-badge&logo=torproject&logoColor=white">
-</p>
-
-<p align="center">
-  <img alt="VirusTotal" src="https://img.shields.io/badge/VirusTotal-Opcional-0a6cff?style=for-the-badge">
-  <img alt="Shodan" src="https://img.shields.io/badge/Shodan-Opcional-e3002b?style=for-the-badge">
-  <img alt="OSINT" src="https://img.shields.io/badge/OSINT-Pasivo-0a6cff?style=for-the-badge">
-  <img alt="Anti-BEC" src="https://img.shields.io/badge/Anti--BEC-Defensa-e3002b?style=for-the-badge">
-</p>
-
-<p align="center">
-  <img alt="Plataforma" src="https://img.shields.io/badge/Plataforma-Linux_%C2%B7_macOS_%C2%B7_Windows-0a6cff?style=for-the-badge&logo=linux&logoColor=white">
-  <img alt="Idioma" src="https://img.shields.io/badge/Idioma-ES_%2F_EN-e3002b?style=for-the-badge&logo=googletranslate&logoColor=white">
-  <img alt="Uso" src="https://img.shields.io/badge/Uso-Solo_defensivo-0a6cff?style=for-the-badge">
-  <img alt="Datos" src="https://img.shields.io/badge/Datos-Todo_en_RAM-e3002b?style=for-the-badge">
-</p>
-
-<p align="center">
-  <img alt="Telemetría" src="https://img.shields.io/badge/Telemetr%C3%ADa-Cero-0a6cff?style=for-the-badge">
-  <img alt="Estado" src="https://img.shields.io/badge/Estado-Beta-orange?style=for-the-badge">
-  <img alt="Licencia" src="https://img.shields.io/badge/Licencia-MIT-e3002b?style=for-the-badge">
-  <img alt="Autor" src="https://img.shields.io/badge/Autor-CONDOR2026-0a6cff?style=for-the-badge&logo=github&logoColor=white">
-</p>
-
+[![Anti-BEC](https://img.shields.io/badge/Defense-Anti--BEC-0a6cff?style=flat-square)](#)
+[![Phishing](https://img.shields.io/badge/Detect-Phishing-e3002b?style=flat-square)](#)
+[![EML Parser](https://img.shields.io/badge/EML-Parser-0a6cff?style=flat-square)](#)
+[![IMAP Search](https://img.shields.io/badge/IMAP-SSL_Search-e3002b?style=flat-square)](#)
+[![URL Observe](https://img.shields.io/badge/URL-Passive_Observe-0a6cff?style=flat-square)](#)
+[![Tor SOCKS5](https://img.shields.io/badge/Tor-SOCKS5-e3002b?style=flat-square)](#)
+[![YARA Rules](https://img.shields.io/badge/YARA-Rules-0a6cff?style=flat-square)](#)
+[![C2 Detection](https://img.shields.io/badge/Detect-C2_Channels-e3002b?style=flat-square)](#)
+[![Attachment Analysis](https://img.shields.io/badge/Analysis-Attachments_Static-0a6cff?style=flat-square)](#)
+[![SPF DKIM DMARC](https://img.shields.io/badge/Auth-SPF_%2F_DKIM_%2F_DMARC-e3002b?style=flat-square)](#)
+[![Spoof Detection](https://img.shields.io/badge/Detect-Display_Spoofing-0a6cff?style=flat-square)](#)
+[![Lookalike](https://img.shields.io/badge/Detect-Lookalike_Domains-e3002b?style=flat-square)](#)
+[![IOC Extraction](https://img.shields.io/badge/Extract-IOCs-0a6cff?style=flat-square)](#)
+[![Graph](https://img.shields.io/badge/View-Cytoscape_Graph-e3002b?style=flat-square)](#)
+[![Metrics](https://img.shields.io/badge/View-Plotly_Metrics-0a6cff?style=flat-square)](#)
+[![Dash Panel](https://img.shields.io/badge/UI-Dash_Panel-e3002b?style=flat-square)](#)
+[![VirusTotal](https://img.shields.io/badge/Enrich-VirusTotal-0a6cff?style=flat-square)](#)
+[![Shodan](https://img.shields.io/badge/Enrich-Shodan-e3002b?style=flat-square)](#)
+[![DoH DNS](https://img.shields.io/badge/DNS-DoH-0a6cff?style=flat-square)](#)
+[![TLS Inspection](https://img.shields.io/badge/Inspect-TLS_Cert-e3002b?style=flat-square)](#)
+[![All in RAM](https://img.shields.io/badge/Data-All_in_RAM-0a6cff?style=flat-square)](#)
+[![No Telemetry](https://img.shields.io/badge/Telemetry-Cero-e3002b?style=flat-square)](#)
+[![Defensive](https://img.shields.io/badge/Use-Defensive_Only-0a6cff?style=flat-square)](#)
+[![MIT License](https://img.shields.io/badge/License-MIT-e3002b?style=flat-square)](#)
+[![Author](https://img.shields.io/badge/Autor-CONDOR2026-0a6cff?style=flat-square)](#)
 ---
 
 ## 🎯 Qué es
