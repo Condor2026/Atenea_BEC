@@ -1,5 +1,5 @@
 <div align="center">
-🦉 ATENEA BEC
+🦉 ATENEA BEC 🦉
 
 ### Panel local de autodefensa contra phishing, fraude BEC y malware en el correo
 ![Condor](Atenea.jpeg)
