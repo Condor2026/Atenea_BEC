@@ -297,7 +297,7 @@ El riesgo final de un nodo es el **máximo** entre todas las fuentes que lo obse
 ### 1. Clonar el repositorio
 
 ```bash
-git clone https://github.com/Condor2026/Atenea_BEC.git
+git clone https://github.com/Condor2026/Atenea_BEC
 cd Atenea_BEC
 ```
 
