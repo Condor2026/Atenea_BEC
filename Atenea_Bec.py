@@ -1,5 +1,7 @@
 """
 Atenea BEC: análisis de correos + observación pasiva de URLs
+# BY: CONDOR2026 
+
   pip install dash dash-cytoscape plotly pandas "requests[socks]" python-whois dnspython
 Todo vive en RAM; solo se guarda lo que descargues.
 Uso ético: solo sobre correos recibidos/reportados.
