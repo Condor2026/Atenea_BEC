@@ -5,6 +5,10 @@
   <sub>Panel local de autodefensa contra phishing, fraude BEC y malware en el correo</sub>
 </p>
 
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=5000&pause=1000&color=FF0000&center=true&vCenter=true&width=800&lines=Condor2026;Atenea_BEC;Panel+local+anti-phishing;Fraude+BEC+%C2%B7+Malware;An%C3%A1lisis+de+email+y+archivos;Grafo+de+relaciones+%C2%B7+Casos" alt="Typing animation" />
+</p>
+
 ![Condor](Atenea.jpeg) 
 
 [![Anti-BEC](https://img.shields.io/badge/Defense-Anti--BEC-0a6cff?style=flat-square)](#)
